@@ -64,3 +64,4 @@ Carbon Base Layer :
 sudo dpkg carbon-base*.deb
 
 ```
+4. Lalu Download Desktop Environment yg dikehendaki setelah Carbon-Base selesai diinstall 
