@@ -54,3 +54,8 @@ Carbon Base Layer :
 <img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/niri/4.png" />
 <img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/niri/5.png" />
 
+
+# HOW TO INSTALL 
+1. INSTALL DEBIAN 13 menggunakan pilih hanya Debian Desktop Environment saja ( pasti akan menginstall Minimal GONME )
+2. Download Carbon-Base sebagai base layer
+3. Install menggunakan ''' bash sudo dpkg carbon-base*.deb'''
