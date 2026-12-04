@@ -61,7 +61,12 @@ Carbon Base Layer :
 3. Install menggunakan
    
 ```
-sudo dpkg carbon-base*.deb
+sudo apt install /carbon-base*.deb
+
+```
+atau 
+```
+sudo dpkg -i carbon-base*.deb jika muncul error pergunakan sudo apt --fix-broken install
 
 ```
 4. Lalu Download Desktop Environment yg dikehendaki setelah Carbon-Base selesai diinstall 
