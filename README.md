@@ -60,5 +60,7 @@ Carbon Base Layer :
 2. Download Carbon-Base sebagai base layer
 3. Install menggunakan
    
-```sudo dpkg carbon-base*.deb
+```
+sudo dpkg carbon-base*.deb
+
 ```
