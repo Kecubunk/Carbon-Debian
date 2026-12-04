@@ -58,4 +58,7 @@ Carbon Base Layer :
 # HOW TO INSTALL 
 1. INSTALL DEBIAN 13 menggunakan pilih hanya Debian Desktop Environment saja ( pasti akan menginstall Minimal GONME )
 2. Download Carbon-Base sebagai base layer
-3. Install menggunakan ''' bash sudo dpkg carbon-base*.deb'''
+3. Install menggunakan
+   
+```sudo dpkg carbon-base*.deb
+```
