@@ -21,3 +21,36 @@
 *A curated, multi-flavour Linux desktop experience — installed your way.*
 
 </div>
+
+# BASE
+Carbon Base Layer :
+   1. LIGHTDM Login Manager sebagai default  ( lebih dingan dibandingkan dengan GDM3)
+   2. LIGHTDM_greeter-settings  untuk pengaturan lightdm
+   3.  Gnome-Minimal  (Debian Desktop Environment)
+   4.  Carbon-Kernel ( Kernel berbasis Debian menggunakan Patch BORE seperti pada CachyOS meningkatkan kinerja dan Smooth Desktop)
+   5.  Kernel Manager 
+   6.  starship
+   7 . pywal
+
+# Gnome
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/gnome/1.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/gnome/2.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/gnome/3.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/gnome/4.png" />
+
+# XFCE 
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/xfce/1.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/xfce/2.png" />
+
+# OpenBox
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/openbox/1.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/openbox/2.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/openbox/3.png" />
+
+# Niri
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/niri/0.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/niri/1.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/niri/2.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/niri/4.png" />
+<img src="https://github.com/Kecubunk/Carbon-Debian/blob/master/niri/5.png" />
+
